@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">Email autocomplete</string>
+    <string name="screen_title">Email</string>
+    <string name="screen_subtitle">Type @ to complete the address from common domains</string>
+    <string name="email_label">Email</string>
+    <string name="email_placeholder">name@example.com</string>
+    <string name="clear_email">Clear email</string>
+    <string name="suggestion_header">Suggestions</string>
+</resources>

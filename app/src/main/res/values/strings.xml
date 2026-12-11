@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">邮箱自动补全</string>
+    <string name="screen_title">邮箱</string>
+    <string name="screen_subtitle">输入 @ 后，从常用后缀里补全完整地址</string>
+    <string name="email_label">邮箱</string>
+    <string name="email_placeholder">name@example.com</string>
+    <string name="clear_email">清空邮箱</string>
+    <string name="suggestion_header">可选地址</string>
+</resources>
